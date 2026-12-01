@@ -7,6 +7,8 @@ import org.bukkit.command.CommandSender;
 import org.bukkit.command.TabCompleter;
 import org.bukkit.entity.Player;
 import org.bukkit.plugin.java.JavaPlugin;
+import ru.merzko63.telegramconnection.utils.TelegramListener;
+import ru.merzko63.telegramconnection.utils.TelegramSender;
 
 import java.net.HttpURLConnection;
 import java.net.URL;
