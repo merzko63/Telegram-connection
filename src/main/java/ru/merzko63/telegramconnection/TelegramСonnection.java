@@ -3,10 +3,10 @@ package ru.merzko63.telegramconnection;
 import org.bukkit.plugin.java.JavaPlugin;
 import ru.merzko63.telegramconnection.modules.ConfigManager;
 import ru.merzko63.telegramconnection.modules.TelegramCommands;
-import ru.merzko63.telegramconnection.modules.TelegramListener;
-import ru.merzko63.telegramconnection.modules.TelegramSender;
+import ru.merzko63.telegramconnection.utils.TelegramListener;
+import ru.merzko63.telegramconnection.utils.TelegramSender;
 
-public final class Telegram_connection extends JavaPlugin {
+public final class TelegramСonnection extends JavaPlugin {
     private ConfigManager config;
     private TelegramSender sender;
     private TelegramListener listener;

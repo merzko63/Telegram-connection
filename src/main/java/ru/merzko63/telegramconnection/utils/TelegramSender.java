@@ -1,6 +1,7 @@
-package ru.merzko63.telegramconnection.modules;
+package ru.merzko63.telegramconnection.utils;
 
 import org.bukkit.plugin.java.JavaPlugin;
+import ru.merzko63.telegramconnection.modules.ConfigManager;
 
 import java.io.OutputStream;
 import java.net.HttpURLConnection;

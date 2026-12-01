@@ -1,4 +1,4 @@
-package ru.merzko63.telegramconnection.modules;
+package ru.merzko63.telegramconnection.utils;
 
 import org.bukkit.Bukkit;
 import org.bukkit.ChatColor;
@@ -11,8 +11,8 @@ import org.bukkit.event.player.PlayerQuitEvent;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.event.player.PlayerAdvancementDoneEvent;
 import org.bukkit.advancement.Advancement;
-import io.papermc.paper.event.player.AsyncChatEvent;
-import net.kyori.adventure.text.serializer.plain.PlainTextComponentSerializer;
+import ru.merzko63.telegramconnection.modules.ConfigManager;
+import ru.merzko63.telegramconnection.modules.TelegramCommands;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
@@ -220,11 +220,10 @@ public class TelegramListener implements Listener {
     }
 
     @EventHandler
-    public void onChat(AsyncChatEvent e) {
+    public void onChat(org.bukkit.event.player.AsyncPlayerChatEvent e) {
         if (config.broadcastChat()) {
             Player player = e.getPlayer();
-            // Исправлено для Paper 1.20
-            String message = PlainTextComponentSerializer.plainText().serialize(e.originalMessage());
+            String message = e.getMessage();
             String rank = "";
             String formatted = config.getFormatFromMinecraft()
                     .replace("%rank%", rank)

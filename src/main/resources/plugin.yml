@@ -1,8 +1,9 @@
 name: Telegram-connection
 version: '1.0'
-main: ru.merzko63.telegramconnection.Telegram_connection
+main: ru.merzko63.telegramconnection.TelegramСonnection
 description: Telegram integration for Minecraft server
 author: merzko63
+api-version: '1.21'
 
 commands:
   telegram:
@@ -15,8 +16,3 @@ commands:
   tgreload:
     description: Reload Telegram plugin config
     usage: /tgreload
-
-permissions:
-  telegram.admin:
-    description: Allows all Telegram commands
-    default: op
